@@ -8,6 +8,8 @@ Universal LLM Lab is a local measurement instrument for language models. There i
 
 ---
 
+*Source code is kept private and is available on request.*
+
 ## Principles
 
 | | |
